@@ -450,3 +450,66 @@ footer {
 
 /* Golden portal outline */
 
+
+
+/* Moon in the winter sky */
+.sky-moon {
+    position: absolute;
+    z-index: 1;
+    top: clamp(92px, 15vh, 160px);
+    right: 15%;
+}
+
+.sky-moon summary {
+    display: grid;
+    place-items: center;
+    width: clamp(46px, 5vw, 72px);
+    aspect-ratio: 1;
+    cursor: pointer;
+    list-style: none;
+    border-radius: 50%;
+}
+
+.sky-moon summary::-webkit-details-marker {
+    display: none;
+}
+
+.sky-moon summary:focus-visible {
+    outline: 2px solid #deefff;
+    outline-offset: 4px;
+}
+
+.sky-moon canvas {
+    width: 88%;
+    filter: drop-shadow(0 0 9px rgba(201, 225, 255, 0.55));
+}
+
+.sky-moon-status {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: max-content;
+    padding: 9px 13px;
+    border: 1px solid rgba(201, 225, 255, 0.35);
+    border-radius: 10px;
+    background: #101d2b;
+    color: #e2edfa;
+    text-align: right;
+}
+
+.sky-moon-status span {
+    display: block;
+    margin-top: 4px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .sky-moon {
+        top: 116px;
+        right: 8%;
+    }
+
+    .hero:has(.sky-moon:not([hidden])) {
+        padding-top: 175px;
+    }
+}
