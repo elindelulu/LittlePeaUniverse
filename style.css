@@ -450,3 +450,29 @@ footer {
 
 /* Golden portal outline */
 
+.hero.studio-intro {
+    min-height: auto;
+    padding-top: 40px;
+}
+.studio-info-strip {
+    padding: 8px 16px;
+    text-align: center;
+    font-size: 13px;
+    color: #d4b483;
+    background: #0b141d;
+}
+
+.studio-menu {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 12px;
+    padding: 18px 5%;
+    background: #16232e;
+    border-bottom: 1px solid rgba(212, 180, 131, 0.4);
+}
+
+.studio-menu > :last-child {
+    justify-self: end;
+    text-align: right;
+}
